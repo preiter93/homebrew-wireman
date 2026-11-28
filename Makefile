@@ -1,7 +1,7 @@
 install:
 	brew install --build-from-source ./Formula/wireman.rb
 
-version = 0.3.8
+version = 0.4.0
 
 download:
 	curl -LO https://github.com/preiter93/wireman/releases/download/v$(version)/wireman-$(version)-aarch64-apple-darwin.tar.gz
