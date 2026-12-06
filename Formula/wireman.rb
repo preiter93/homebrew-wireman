@@ -1,27 +1,27 @@
 class Wireman < Formula
   desc "Wireman: A grpc client for the terminal"
   homepage "https://github.com/preiter93/wireman"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
   head "https://github.com/preiter93/wireman.git", branch: "main"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/preiter93/wireman/releases/download/v0.4.0/wireman-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a4e585ca4a550c483994ab0888d1aefc06974f333a9ca1175cebb7a79cd53c91"
+      url "https://github.com/preiter93/wireman/releases/download/v0.5.0/wireman-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fb730558424ba6fb7386d62f2fafc59a94bd2fd43da453f81bbc320071b96d19"
     else
-      url "https://github.com/preiter93/wireman/releases/download/v0.4.0/wireman-0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5e090feeb8cb845dda2f5f51a0ed480c47660b9dcaedfb26784b1686bcb4fa4f"
+      url "https://github.com/preiter93/wireman/releases/download/v0.5.0/wireman-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "24ddfcda7b9796f5512faad49155ffbd144b0470a095ea165cddd36664a5aa1a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/preiter93/wireman/releases/download/v0.4.0/wireman-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e67b13139d26607491c612b160223904eb6c2d4134b6d048b709f92f8d97753b"
+      url "https://github.com/preiter93/wireman/releases/download/v0.5.0/wireman-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "172ca27a84f4a2276597255789f68507c5054cf867f06d7bbe372ee217761f4e"
     else
-      url "https://github.com/preiter93/wireman/releases/download/v0.4.0/wireman-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3043ab467d9e1f604f0a4120fbe97dae5d2deac759f209eb8882c61f9a4abb14"
+      url "https://github.com/preiter93/wireman/releases/download/v0.5.0/wireman-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a0b9a41549b8f2c886a65aedcefacaa2f81453e0665114215e8b9ea11154ee3a"
     end
   end
   
